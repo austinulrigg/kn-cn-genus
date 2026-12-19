@@ -1,0 +1,3 @@
+# Genus of K_n − C_n
+
+This repository stores runs of [PAGE](https://github.com/SanderGi/Genus/tree/main/PAGE) that compute the genus of $K_n - C_n$, the complete graph on $n$ vertices with a Hamiltonian cycle removed, for small $n$. Each row of `results.csv` is one finished run. It gives the genus, the value $\lceil (n^2-9n+12)/12 \rceil$ for comparison, the number of faces of each length (`3:50 4:1` means 50 triangles and one face of length 4), and the time and memory used. The faces of each embedding are in `faces/`, where the vertices are $0, \dots, n-1$ and the cycle removed is $0, 1, \dots, n-1$. All runs used `page.c` with its limit of 8 threads raised to 14, on an Apple M4 Pro with 14 cores.

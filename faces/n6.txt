@@ -1,0 +1,6 @@
+Solution with 5 cycles (genus 0) found in 4 iterations:
+0 2 4 0 
+1 5 3 1 
+0 3 5 2 0 
+0 4 1 3 0 
+1 4 2 5 1 
